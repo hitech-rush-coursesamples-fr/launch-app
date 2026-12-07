@@ -1,0 +1,13 @@
+{
+  "name": "release-day",
+  "version": "1.0.0",
+  "description": "Application de départ du module 6 du cours Docker 2026 : une page et un compteur de visites dans le volume /data",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=26"
+  },
+  "license": "MIT"
+}
